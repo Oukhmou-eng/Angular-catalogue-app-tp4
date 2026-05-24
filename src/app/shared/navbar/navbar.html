@@ -1,0 +1,27 @@
+<!-- navbar.component.html -->
+<nav class="navbar">
+<span class="logo">🏠 CatalogueApp</span>
+<!-- routerLink : navigation sans rechargement -->
+<!-- routerLinkActive : ajoute la classe 'actif' sur le lien de la page active -->
+<a routerLink="/accueil"
+routerLinkActive="actif"
+[routerLinkActiveOptions]="{exact: true}">
+🏠 Accueil
+</a>
+<a routerLink="/produits"
+routerLinkActive="actif">
+🏠 Produits
+</a>
+<a routerLink="/contact"
+routerLinkActive="actif">
+🏠 Contact
+</a>
+<a routerLink="/admin"
+routerLinkActive="actif">
+🏠 Admin
+</a>
+<a routerLink="/login"
+routerLinkActive="actif">
+🏠 Connexion
+</a>
+</nav>
